@@ -1,7 +1,7 @@
 
 <h1 align="center">Hi 👋, I'm Om Gadekar</h1>
 
-<h3 align="center">Full Stack Developer | Software Engineer | AI/ML Enthusiast</h3>
+<h3 align="center">Full Stack Developer | Software Engineer Intern | AI/ML Enthusiast</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=omgadekar01&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
