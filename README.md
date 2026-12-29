@@ -72,62 +72,9 @@
 
 Some projects I have worked on:
 
-\<table>
-&#x20; \<tr>
-&#x20;   \<td width="50%">
-&#x20;     \<h3 align="center">🤖 Intelligent AI Attendance\</h3>
-&#x20;     \<p align="center">
-&#x20;       AI-powered attendance management project using face recognition.
-&#x20;     \</p>
-&#x20;     \<p align="center">
-&#x20;       \<a href="[https://github.com/omgadekar01/Intelligent_AI_Attendance](https://github.com/omgadekar01/Intelligent_AI_Attendance)">
-&#x20;         \<img src="[https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/View%20Project-181717?style=for-the-badge\&logo=github)" alt="View Project"/>
-&#x20;       \</a>
-&#x20;     \</p>
-&#x20;   \</td>
-&#x20;   \<td width="50%">
-&#x20;     \<h3 align="center">🍱 FoodBridge.xyz\</h3>
-&#x20;     \<p align="center">
-&#x20;       A food redistribution platform concept connecting food donors, NGOs and recipients.
-&#x20;     \</p>
-&#x20;     \<p align="center">
-&#x20;       \<a href="[https://github.com/omgadekar01/FoodBridge.xyz](https://github.com/omgadekar01/FoodBridge.xyz)">
-&#x20;         \<img src="[https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/View%20Project-181717?style=for-the-badge\&logo=github)" alt="View Project"/>
-&#x20;       \</a>
-&#x20;     \</p>
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td width="50%">
-&#x20;     \<h3 align="center">🎥 Full Stack Video Meeting App\</h3>
-&#x20;     \<p align="center">
-&#x20;       Real-time video meeting application with communication features.
-&#x20;     \</p>
-&#x20;     \<p align="center">
-&#x20;       \<a href="[https://github.com/omgadekar01/Fullstack_Video_Meeting_App](https://github.com/omgadekar01/Fullstack_Video_Meeting_App)">
-&#x20;         \<img src="[https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/View%20Project-181717?style=for-the-badge\&logo=github)" alt="View Project"/>
-&#x20;       \</a>
-&#x20;     \</p>
-&#x20;   \</td>
-&#x20;   \<td width="50%">
-&#x20;     \<h3 align="center">🛡️ KAVACH Industrial Safety AI\</h3>
-&#x20;     \<p align="center">
-&#x20;       AI-based industrial safety monitoring project.
-&#x20;     \</p>
-&#x20;     \<p align="center">
-&#x20;       \<a href="[https://github.com/omgadekar01/KAVACH-Industrial-Safety-AI](https://github.com/omgadekar01/KAVACH-Industrial-Safety-AI)">
-&#x20;         \<img src="[https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/View%20Project-181717?style=for-the-badge\&logo=github)" alt="View Project"/>
-&#x20;       \</a>
-&#x20;     \</p>
-&#x20;   \</td>
-&#x20; \</tr>
-\</table>
+\<table>   \<tr>     \<td width="50%">       \<h3 align="center">🤖 Intelligent AI Attendance\</h3>       \<p align="center">         AI-powered attendance management project using face recognition.       \</p>       \<p align="center">         \<a href="[https://github.com/omgadekar01/Intelligent_AI_Attendance](https://github.com/omgadekar01/Intelligent_AI_Attendance)">           \<img src="[https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/View%20Project-181717?style=for-the-badge\&logo=github)" alt="View Project"/>         \</a>       \</p>     \</td>     \<td width="50%">       \<h3 align="center">🍱 FoodBridge.xyz\</h3>       \<p align="center">         A food redistribution platform concept connecting food donors, NGOs and recipients.       \</p>       \<p align="center">         \<a href="[https://github.com/omgadekar01/FoodBridge.xyz](https://github.com/omgadekar01/FoodBridge.xyz)">           \<img src="[https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/View%20Project-181717?style=for-the-badge\&logo=github)" alt="View Project"/>         \</a>       \</p>     \</td>   \</tr>   \<tr>     \<td width="50%">       \<h3 align="center">🎥 Full Stack Video Meeting App\</h3>       \<p align="center">         Real-time video meeting application with communication features.       \</p>       \<p align="center">         \<a href="[https://github.com/omgadekar01/Fullstack_Video_Meeting_App](https://github.com/omgadekar01/Fullstack_Video_Meeting_App)">           \<img src="[https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/View%20Project-181717?style=for-the-badge\&logo=github)" alt="View Project"/>         \</a>       \</p>     \</td>     \<td width="50%">       \<h3 align="center">🛡️ KAVACH Industrial Safety AI\</h3>       \<p align="center">         AI-based industrial safety monitoring project.       \</p>       \<p align="center">         \<a href="[https://github.com/omgadekar01/KAVACH-Industrial-Safety-AI](https://github.com/omgadekar01/KAVACH-Industrial-Safety-AI)">           \<img src="[https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/View%20Project-181717?style=for-the-badge\&logo=github)" alt="View Project"/>         \</a>       \</p>     \</td>   \</tr> \</table>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/omgadekar01?tab=repositories](https://github.com/omgadekar01?tab=repositories)">
-&#x20;   \<img src="[https://img.shields.io/badge/Explore%20All%20Repositories-2962FF?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20All%20Repositories-2962FF?style=for-the-badge\&logo=github\&logoColor=white)" alt="All Repositories"/>
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://github.com/omgadekar01?tab=repositories](https://github.com/omgadekar01?tab=repositories)">     \<img src="[https://img.shields.io/badge/Explore%20All%20Repositories-2962FF?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20All%20Repositories-2962FF?style=for-the-badge\&logo=github\&logoColor=white)" alt="All Repositories"/>   \</a> \</p>
 
 ---
 
